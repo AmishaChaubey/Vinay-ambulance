@@ -21,7 +21,7 @@ export default function BlogDetail() {
           <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist or has been removed.</p>
           <button
             onClick={() => navigate("/blog")}
-            className="px-8 py-3 bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition-colors duration-300 flex items-center justify-center gap-2 mx-auto"
+            className="px-8 py-3 bg-[#ea2849] text-white rounded-lg hover:bg-[#d61e3d] transition-colors duration-300 flex items-center justify-center gap-2 mx-auto"
           >
             <ArrowLeft size={18} />
             Back to Blog
@@ -122,7 +122,7 @@ export default function BlogDetail() {
                   <div className="max-w-5xl mx-auto">
           <button
             onClick={() => navigate("/blog")}
-            className="flex items-center gap-2 text-white p-4 rounded-lg hover:bg-gray-600 transition-colors duration-300 bg-gradient-to-r from-gray-700 to-gray-900"
+            className="flex items-center gap-2 text-white p-4 rounded-lg hover:bg-[#d40729] transition-colors duration-300 bg-[#ea2849]"
           >
             <ArrowLeft size={20} />
             <span className="font-medium">Back to Blog</span>

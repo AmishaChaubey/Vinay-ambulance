@@ -22,13 +22,18 @@ export default function BlogList() {
       {/* ✅ Header */}
 <div className="relative overflow-hidden text-white mt-15 h-96 md:h-[500px]">
   {/* Background Image with Parallax Effect */}
-  <div 
-    className="absolute inset-0 bg-cover bg-center bg-fixed"
-    style={{ backgroundImage: "url(/banner11.png)" }}
-  >
-    <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
-  </div>
+   <div className="relative overflow-hidden text-white mt-15 h-96 md:h-[500px]">
+        <div className="absolute inset-0 bg-cover bg-center bg-fixed" style={{ backgroundImage: "url('/Vinay banner/Contact us.png')" }}>
+          <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
+        </div>
 
+        <div className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"}`}>
+          <div className="w-full text-center">
+            <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif drop-shadow-lg">Our Blogs</h1>
+            <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">Helpful insights and guidance for difficult times</p>
+          </div>
+        </div>
+      </div>
   <div
     className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transform transition-all duration-1000 ${
       isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"

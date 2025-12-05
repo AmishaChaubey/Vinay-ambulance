@@ -17,50 +17,55 @@ export default function WelcomeSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          {/* Simple Icon */}
+          {/* Icon */}
           <div className="flex justify-center mb-6">
-            <Heart className="w-10 h-10 text-gray-400" />
+            <Heart className="w-10 h-10 text-[#ea2849]" />
           </div>
 
-          {/* Simple Title */}
-          <h1 className="text-3xl sm:text-4xl font-serif text-gray-800 mb-6">
-            Compassionate Funeral Services
+          {/* Title */}
+          <h1 className="text-3xl sm:text-4xl font-serif text-[#2d8efa] mb-6">
+            Dignified End-of-Life Services
           </h1>
 
-          {/* Simple Description */}
-          <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed">
-            We provide dignified funeral services with respect and care. 
-            Our services include freezer boxes, funeral arrangements, 
-            cremation support, and transportation during your time of need.
+          {/* Description */}
+          <p className="text-base sm:text-lg text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed">
+           We provide respectful and professional funeral services, offering comfort and support to families during their time of loss. Our services include secure freezer boxes, complete funeral planning, cremation assistance, and efficient transportation solutions. Committed to treating every loved one with dignity, we ensure a seamless and compassionate experience during your most difficult moments.
           </p>
 
-          {/* Simple Service List */}
+          {/* Services */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10 max-w-2xl mx-auto text-sm">
-            <div className="py-3 px-4 bg-gray-50 rounded text-gray-700">
+            <div className="py-3 px-4 bg-[#2d8efa]/10 rounded text-[#2d8efa]">
               Freezer Box
             </div>
-            <div className="py-3 px-4 bg-gray-50 rounded text-gray-700">
+            <div className="py-3 px-4 bg-[#ea2849]/10 rounded text-[#ea2849]">
               Funeral Arrangements
             </div>
-            <div className="py-3 px-4 bg-gray-50 rounded text-gray-700">
+            <div className="py-3 px-4 bg-[#2d8efa]/10 rounded text-[#2d8efa]">
               Cremation Support
             </div>
-            <div className="py-3 px-4 bg-gray-50 rounded text-gray-700">
+            <div className="py-3 px-4 bg-[#ea2849]/10 rounded text-[#ea2849]">
               Transportation
             </div>
           </div>
 
-          {/* Simple CTA */}
+          {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-           <Link to='/services'> <button className="bg-gradient-to-r from-gray-700 to-gray-900 text-white px-8 py-3 rounded hover:bg-gray-700 transition-colors">
-              Our Services
-            </button>
+
+            {/* Blue Button */}
+            <Link to="/services">
+              <button className="bg-[#2d8efa] text-white px-8 py-3 rounded hover:bg-[#1c73d6] transition-colors">
+                Our Services
+              </button>
             </Link>
-           <Link to='/contact'> <button className="border-2 border-gray-300 text-gray-700 px-8 py-3 rounded hover:border-gray-400 hover:bg-gray-50 transition-colors flex items-center gap-2">
-              <Phone className="w-4 h-4" />
-              Contact Us
-            </button>
+
+            {/* Red Border Button */}
+            <Link to="/contact">
+              <button className="border-2 border-[#ea2849] text-[#ea2849] px-8 py-3 rounded hover:bg-[#ea2849]/10 transition-colors flex items-center gap-2">
+                <Phone className="w-4 h-4" />
+                Contact Us
+              </button>
             </Link>
+
           </div>
         </div>
       </div>

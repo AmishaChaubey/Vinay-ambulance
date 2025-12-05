@@ -1,74 +1,74 @@
 export const blogData = [
   {
     id: 1,
-    title: "Understanding Emergency Response for Freezer Box & Funeral Services",
-    excerpt: "How professional teams ensure quick and dignified service during critical moments...",
+    title: "24/7 Ambulance Service for Deceased Transportation",
+    excerpt: "How our specialized ambulance service ensures dignified and respectful transport...",
     content:
-      "Quick response time is essential when families require a dead body freezer box, cremation arrangements, or funeral services. In this updated guide, we explain how our team ensures timely service through efficient coordination, 24/7 availability, and strategically located support units. We also outline what families can do to speed up the process—such as keeping basic documents ready and providing accurate pickup details. Our goal is to make a difficult time easier by offering dignified, fast, and reliable service.",
-    author: "Service Director Sarah Johnson",
+      "When a loved one passes away, timely and respectful transportation is crucial. Our specialized ambulance service is equipped to transport deceased individuals with dignity and care. Our vehicles are designed with separate compartments for family members and the deceased, ensuring proper separation and respect. Our trained staff handles all aspects of transportation, from documentation to final delivery at the designated location. We operate 24/7 to provide immediate assistance during these difficult times.",
+    author: "Emergency Response Team",
     date: "March 15, 2025",
     readTime: "5 min read",
-    category: "Funeral Services",
-    image: "/blog-img/1.jpg"
+    category: "Ambulance Service",
+    image: "/blog-img/blog1.png"
   },
   {
     id: 2,
-    title: "How Professionals Handle and Preserve the Deceased With Care",
-    excerpt: "Learn how experts maintain dignity and hygiene during body handling and freezer box placement...",
+    title: "Advanced Dead Body Freezer Box Technology",
+    excerpt: "Modern preservation systems that maintain dignity and hygiene...",
     content:
-      "Proper handling and preservation of the deceased are crucial for maintaining dignity and ensuring safety. This article explains how trained funeral staff handle the body respectfully from the place of death to the freezer box, ambulance, or cremation ground. We also discuss temperature-controlled preservation, hygiene measures, and the safe use of freezer boxes. Whether it's a home pickup or hospital coordination, our technicians follow standardized protocols to ensure professional, gentle, and respectful care.",
-    author: "Mortuary Care Specialist Mike Chen",
+      "Our dead body freezer boxes utilize advanced technology to ensure proper preservation with dignity. Each unit features precise temperature control systems that maintain optimal conditions for preservation, preventing decomposition while allowing families time for ceremonies. The freezer boxes are designed with hygienic interiors, easy access for viewing, and energy-efficient operation. Our team provides quick delivery, installation, and maintenance services to ensure everything functions properly throughout the preservation period.",
+    author: "Technical Director",
     date: "March 12, 2025",
     readTime: "8 min read",
-    category: "Mortuary Handling",
-    image: "/blog-img/2.png"
+    category: "Freezer Box Technology",
+    image: "/blog-img/blog2.png"
   },
   {
     id: 3,
-    title: "Modern Dead Body Freezer Box Technology Explained",
-    excerpt: "A look at today’s advanced preservation systems used in funeral services...",
+    title: "Emergency Ambulance Response: What Families Should Know",
+    excerpt: "Understanding our rapid response system for funeral transportation needs...",
     content:
-      "Freezer box technology has transformed funeral preservation standards. In this article, we explore the modern features used in high-quality dead body freezer boxes, including digital temperature controls, energy-efficient compressors, antimicrobial interiors, and stable cooling systems. We also discuss how these advancements help families by ensuring hygienic and long-lasting preservation, especially when relatives need time to gather for last rites.",
-    author: "Technical Director Lisa Wang",
+      "When facing the loss of a loved one, understanding our emergency ambulance response system can help families navigate this difficult time. Our dispatch center operates 24/7 with trained professionals who respond quickly to transportation requests. We provide clear communication about arrival times, proper handling procedures, and documentation requirements. Our ambulances are equipped with necessary medical supplies and preservation equipment to ensure dignified transport from homes, hospitals, or other locations to funeral homes or crematoriums.",
+    author: "Emergency Coordinator",
     date: "March 8, 2025",
     readTime: "6 min read",
-    category: "Technology",
-    image: "/blog-img/3.jpg"
+    category: "Emergency Response",
+    image: "/blog-img/blog3.png"
   },
   {
     id: 4,
-    title: "Emotional Support for Families During Funeral Arrangements",
-    excerpt: "How professional funeral teams help families cope during challenging moments...",
+    title: "Hygiene Standards in Dead Body Freezer Box Services",
+    excerpt: "How we maintain the highest standards of cleanliness and safety...",
     content:
-      "Losing a loved one is overwhelming, and families often struggle to make quick decisions about cremation, rituals, transport, and freezer box arrangements. This article focuses on how our team provides emotional support, clear guidance, and compassionate assistance. From helping families understand cremation options to coordinating Pandit Ji services and documentation, our goal is to reduce stress and provide peaceful, dignified support during a difficult time.",
-    author: "Counseling Expert Dr. Emily Rodriguez",
+      "Maintaining proper hygiene in dead body freezer box services is our top priority. Our preservation units undergo regular sanitization using hospital-grade disinfectants between each use. The interior surfaces are made of non-porous materials that prevent bacterial growth and are easy to clean. Our staff follows strict protocols including wearing protective gear, using disposable coverings, and implementing proper ventilation. We provide families with documentation of all hygiene procedures to ensure complete transparency and peace of mind.",
+    author: "Hygiene Specialist",
     date: "March 5, 2025",
     readTime: "7 min read",
-    category: "Family Support",
-    image: "/blog-img/4.png"
+    category: "Hygiene Standards",
+    image: "/blog-img/10.jpg"
   },
   {
     id: 5,
-    title: "How Communities Can Prepare for Funeral & Emergency Situations",
-    excerpt: "Ensuring dignified care during emergencies and mass-casualty events...",
+    title: "Ambulance Fleet: Specialized Vehicles for Funeral Services",
+    excerpt: "Our fleet of dedicated vehicles designed for dignified transportation...",
     content:
-      "Community preparedness plays an important role during emergencies. This article discusses how neighborhoods, apartments, and institutions can prepare for sudden deaths by maintaining updated emergency contacts, understanding freezer box arrangements, and knowing how to coordinate transport or cremation services quickly. We also explain how having access to experienced funeral professionals helps ensure dignified handling and quick support during unexpected situations.",
-    author: "Community Coordinator James Brown",
+      "Our ambulance fleet consists of specially designed vehicles that cater specifically to funeral transportation needs. Each vehicle features a separate, climate-controlled compartment for the deceased, allowing family members to travel in the main cabin. The vehicles are equipped with hydraulic lifts for safe transfer, advanced preservation equipment, and communication systems for coordination with hospitals and funeral homes. Our drivers are trained in both transportation and providing compassionate support to grieving families during transit.",
+    author: "Fleet Manager",
     date: "March 1, 2025",
-    readTime: "4 min read",
-    category: "Community Awareness",
-    image: "/blog-img/5.png"
+    readTime: "5 min read",
+    category: "Ambulance Fleet",
+    image: "/blog-img/blog4.jpg"
   },
   {
     id: 6,
-    title: "Special Care Guidelines for Handling Children in Funeral Services",
-    excerpt: "Understanding the sensitivity and compassion required in pediatric last rites...",
+    title: "Dead Body Freezer Box: Sizes and Capacity Guide",
+    excerpt: "Choosing the right freezer box based on individual needs...",
     content:
-      "Handling the loss of a child requires extraordinary sensitivity. This article explains the special considerations involved in pediatric funeral care, including the use of appropriate freezer box sizes, delicate handling protocols, and emotional support for grieving families. We also cover how our Pandit Ji services adapt rituals for children and how families are guided gently through each step. Compassion, care, and respect are at the heart of every pediatric case we manage.",
-    author: "Pediatric Care Specialist Dr. Amanda Lee",
+      "Selecting the appropriate dead body freezer box size is essential for proper preservation. We offer various sizes designed to accommodate different requirements: small units for individual preservation, medium units for extended viewing periods, and large units for special circumstances. Each size maintains precise temperature control between 0-4°C to prevent decomposition while allowing families adequate time for ceremonies. Our team helps assess specific needs and recommends the most suitable option based on duration, climate conditions, and family preferences.",
+    author: "Product Specialist",
     date: "February 28, 2025",
-    readTime: "9 min read",
-    category: "Pediatric Funeral Care",
-    image: "/blog-img/6.jpg"
+    readTime: "6 min read",
+    category: "Product Guide",
+    image: "/blog-img/3.jpg"
   }
 ];
